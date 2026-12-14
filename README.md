@@ -83,7 +83,13 @@ Em citações com **apud**, só a obra consultada (depois do *apud*) precisa est
 *"Add Python to PATH"* na instalação.
 
 ```bash
-git clone <url-deste-repositorio>
+pip install verificador-academico
+```
+
+Ou, para a versão em desenvolvimento:
+
+```bash
+git clone https://github.com/Liada1/verificador-academico
 cd verificador-academico
 pip install .
 ```
@@ -97,6 +103,19 @@ Prefira **.docx/.odt**: só neles é possível reconhecer as citações longas c
 ---
 
 ## Como usar
+
+### Pela interface (sem terminal)
+
+```bash
+verificador-app
+```
+
+O navegador abre com a tela do verificador. Arraste o trabalho e, se quiser, os PDFs das fontes, marque as
+opções e clique em **Verificar trabalho**. O relatório aparece na mesma tela e pode ser baixado. A interface
+funciona só no seu computador (endereço `127.0.0.1`), e os arquivos enviados ficam numa pasta temporária,
+apagada quando você fecha a janela do programa.
+
+### Pelo terminal
 
 ```bash
 # Verificação mais completa: busca on-line + acervo próprio + relatório visual
@@ -205,6 +224,7 @@ src/verificador/
   analise.py       orquestra a análise e registra o que foi coberto
   relatorio.py     saída no terminal, JSON e HTML
   cli.py           comandos de linha de comando
+  interface.py     interface gráfica no navegador (servidor local)
 tests/             testes automatizados
 exemplos/          trabalho e fontes fictícios para experimentar
 ```
@@ -214,7 +234,7 @@ Contribuições são muito bem-vindas! Leia o [guia de contribuição](CONTRIBUT
 [código de conduta](CODE_OF_CONDUCT.md). Problemas de segurança ou privacidade: veja [SECURITY.md](SECURITY.md).
 
 Ideias para contribuir:
-- interface gráfica ou web, para quem não usa o terminal;
+- instalador para Windows (.exe) que dispense instalar o Python;
 - citações em notas de rodapé;
 - outras bases abertas (CORE, SciELO);
 - referências sugeridas também em APA;

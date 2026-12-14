@@ -86,6 +86,11 @@ def _criar_parser() -> argparse.ArgumentParser:
     p.set_defaults(func=_cmd_analise, fazer_referencias=True, corpus=None, n=5, min_palavras=8,
                    incluir_referencias=False, online=False, max_frases=20, cache=None, semantico=None)
 
+    p = sub.add_parser("interface", help="abre a interface gráfica no navegador")
+    p.add_argument("--porta", type=int, default=0, help="porta local (padrão: uma porta livre qualquer)")
+    p.add_argument("--nao-abrir", action="store_true", help="não abre o navegador automaticamente")
+    p.set_defaults(func=_cmd_interface)
+
     p = sub.add_parser("comparar", help="compara vários trabalhos entre si (ex.: uma turma)")
     p.add_argument("arquivos", nargs="+", metavar="CAMINHO", help="arquivos ou pastas")
     p.add_argument("--limite", type=float, default=20.0,
@@ -118,6 +123,12 @@ def _cmd_analise(args: argparse.Namespace) -> int:
     if args.json:
         salvar_json(analise, args.json)
         print(f"Resultado JSON salvo em: {args.json}")
+    return 0
+
+
+def _cmd_interface(args: argparse.Namespace) -> int:
+    from .interface import iniciar
+    iniciar(porta=args.porta, abrir=not args.nao_abrir)
     return 0
 
 

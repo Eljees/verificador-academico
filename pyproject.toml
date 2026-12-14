@@ -23,6 +23,7 @@ dependencies = [
 
 [project.scripts]
 verificador = "verificador.cli:main"
+verificador-app = "verificador.interface:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

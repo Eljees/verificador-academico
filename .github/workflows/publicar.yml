@@ -1,0 +1,37 @@
+name: publicar no PyPI
+
+# Publica uma nova versão no PyPI sempre que um "release" é publicado no GitHub.
+# Usa Trusted Publishing (OIDC): não há token nem senha guardados no repositório.
+on:
+  release:
+    types: [published]
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build
+      - run: python -m build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacotes
+          path: dist/
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/verificador-academico
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pacotes
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
