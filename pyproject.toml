@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verificador-academico"
+version = "0.3.0"
+description = "Verifica plágio, paráfrase e tradução, indica a fonte correta de cada trecho e confere citações e referências em artigos, TCCs, monografias e dissertações."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["plágio", "tcc", "abnt", "referências", "citações", "acadêmico"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Topic :: Education",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "pypdf>=4",                    # leitura de PDF (inclusive os baixados na busca on-line)
+    "sentence-transformers>=3",    # modo semântico: paráfrases profundas e traduções
+]
+
+[project.scripts]
+verificador = "verificador.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

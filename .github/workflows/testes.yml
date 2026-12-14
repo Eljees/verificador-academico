@@ -1,0 +1,25 @@
+name: testes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      # os testes não precisam das dependências pesadas (modelo de IA); só do pypdf e numpy
+      - run: pip install pypdf numpy
+      - run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: src

@@ -1,0 +1,41 @@
+TECNOLOGIAS DIGITAIS E APRENDIZAGEM NO ENSINO MÉDIO
+
+(Exemplo fictício: autores, obras e dados foram inventados para testar o verificador.)
+
+1 INTRODUÇÃO
+
+A presença de tecnologias digitais nas escolas brasileiras cresceu de forma acelerada na última década. Segundo Almeida (2019), o acesso a dispositivos móveis transformou a relação dos estudantes com a informação, mas não garantiu, por si só, melhores resultados de aprendizagem.
+
+Pesquisas recentes indicam que o uso pedagógico planejado das tecnologias depende diretamente da formação continuada dos professores e do apoio da gestão escolar (BARBOSA; COSTA, 2021). Nem sempre as escolas com laboratórios bem equipados mostram ganhos no desempenho dos alunos, já que somente a infraestrutura não altera as práticas de ensino dos docentes (LIMA, 2022). Sem esse apoio, os recursos tendem a ser subutilizados ou empregados apenas como substitutos do quadro e do livro didático.
+
+2 FUNDAMENTAÇÃO TEÓRICA
+
+Para Ferreira et al. (2020), a aprendizagem mediada por tecnologia exige que o professor assuma o papel de curador de conteúdos. A autora afirma que "o docente deixa de ser a principal fonte de informação e passa a orientar o estudante na seleção crítica do que encontra" (FERREIRA et al., 2020, p. 45).
+
+As metodologias ativas, quando combinadas com recursos digitais, ampliam a participação dos estudantes e favorecem a construção colaborativa do conhecimento em sala de aula, desde que haja objetivos claros e acompanhamento constante por parte do professor. Esse ponto é reforçado por Gomes (2018) e por estudos internacionais (Hall, 2017).
+
+Lima (2022) observa que a desigualdade de acesso à internet ainda limita o alcance dessas práticas, especialmente em regiões rurais. Dados oficiais confirmam esse cenário (IBGE, 2023).
+
+Paulo Freire já defendia uma educação dialógica (FREIRE, 1996 apud MARTINS, 2015), princípio que permanece atual no contexto digital.
+
+3 CONSIDERAÇÕES FINAIS
+
+Conclui-se que a tecnologia, isoladamente, não melhora a aprendizagem; o fator decisivo é a intencionalidade pedagógica (ALMEIDA, 2019; Nunes, 2016).
+
+REFERÊNCIAS
+
+ALMEIDA, Carla M. Escola conectada: dilemas da era digital. São Paulo: Editora Exemplo, 2019.
+
+BARBOSA, Rui; COSTA, Lia. Formação docente e tecnologias. Revista Fictícia de Educação, v. 12, n. 3, p. 101-120, 2021.
+
+FERREIRA, Ana. Curadoria digital na escola. Porto Alegre: Editora Modelo, 2020.
+
+GOMES, Pedro. Metodologias ativas na prática. Curitiba: Editora Teste, 2019.
+
+IBGE. Pesquisa nacional de acesso à internet. Rio de Janeiro: IBGE, 2023. Disponível em: https://www.exemplo.gov.br/pesquisa
+
+MARTINS, Joana. Diálogo e educação. Recife: Editora Exemplo, 2015.
+
+DIAS, Marcos. Avaliação da aprendizagem. Salvador: Editora Modelo, 2017.
+
+LIMA, Sônia. Desigualdade digital no Brasil. Belo Horizonte: Editora Teste, 2022.
